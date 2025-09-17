@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Presensi App</string>
+    <string name="presensi">PRESENSI</string>
+    <string name="submit">SUBMIT</string>
+    <string name="exit">EXIT</string>
+    <string name="keterangan">Keterangan</string>
+</resources>
